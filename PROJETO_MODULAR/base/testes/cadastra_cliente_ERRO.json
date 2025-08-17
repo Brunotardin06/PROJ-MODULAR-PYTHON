@@ -1,0 +1,20 @@
+[
+    {
+        "cpf": "12201581789",
+        "nome": "Pexo Nobo",
+        "telefone": "21998251055",
+        "email": "pedro@gmail.com",
+        "endereco": "Rua do Pedro",
+        "cnh": "123321",
+        "data_nascimento": "25/10/2004"
+    ,
+    {
+        "cpf": "12655270754",
+        "nome": "Atum Barbz",
+        "telefone": "21981227078",
+        "email": "atum@gmail.com",
+        "endereco": "Rua do Barbz",
+        "cnh": "1234567",
+        "data_nascimento": "31/03/2005"
+    }
+]

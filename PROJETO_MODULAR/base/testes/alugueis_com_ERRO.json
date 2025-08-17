@@ -1,0 +1,62 @@
+[
+    {
+        "id_aluguel": 88531139131241034957043246178441734305,
+        "data_inicio": "14/06/2025",
+        "data_fim": "17/06/2025",
+        "data_devolucao": "20/06/2025",
+        "id_carro": 1,
+        "cpf_cliente": "12655270754",
+        "valor": 200.0,
+        "status": 0
+    },
+    {
+        "id_aluguel": 54664322649765369371832904363577867900,
+        "data_inicio": "14/06/2025",
+        "data_fim": "22/06/2025",
+        "data_devolucao": "28/07/2025",
+        "id_carro": 2,
+        "cpf_cliente": "12655270754",
+        "valor": 840.0,
+        "status": 0
+    ,
+    {
+        "id_aluguel": 23,
+        "data_inicio": "15/06/2025",
+        "data_fim": "25/06/2025",
+        "data_devolucao": "25/06/2025",
+        "id_carro": 4,
+        "cpf_cliente": "07963001783",
+        "valor": 720.0,
+        "status": 0
+    },
+    {
+        "id_aluguel": 12345678901234567890123456789012345678,
+        "data_inicio": "16/06/2025",
+        "data_fim": "16/07/2025",
+        "data_devolucao": "16/07/2025",
+        "id_carro": 13,
+        "cpf_cliente": "12201581789",
+        "valor": 45000.0,
+        "status": 0
+    },
+    {
+        "id_aluguel": 1234567890435334,
+        "data_inicio": "16/06/2025",
+        "data_fim": "16/07/2025",
+        "data_devolucao": "",
+        "id_carro": 9,
+        "cpf_cliente": "01585448702",
+        "valor": 45000.0,
+        "status": 1
+    },
+    {
+       "id_aluguel": 234,
+        "data_inicio": "16/06/2025",
+        "data_fim": "16/07/2025",
+        "data_devolucao": "",
+        "id_carro": 5,
+        "cpf_cliente": "01585448702",
+        "valor": 45000.0,
+        "status": 1
+    }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "ano": 2020,
+    "preco_diario": 100.0,
+    "id_carro": 1,
+    "disponivel": true
+  },
+  {
+    "marca": "Honda",
+    "modelo": "Civic",
+    "ano": 2021,
+    "preco_diario": 120.0,
+    "id_carro": 2,
+    "disponivel": true
+  },
+  {
+    "marca": "Ford",
+    "modelo": "Focus",
+    "ano": 2019,
+    "preco_diario": 90.0,
+    "id_carro": 3,
+    "disponivel": false
+  },
+  {
+    "marca": "Chevrolet",
+    "modelo": "Onix",
+    "ano": 2022,
+    "preco_diario": 80.0,
+    "id_carro": 4,
+    "disponivel": true
+  },
+  {
+    "marca": "Volkswagen",
+    "modelo": "Gol",
+    "ano": 2018,
+    "preco_diario": 70.0,
+    "id_carro": 5,
+    "disponivel": true
+  },
+  {
+    "marca": "Hyundai",
+    "modelo": "HB20",
+    "ano": 2023,
+    "preco_diario": 110.0,
+    "id_carro": 6,
+    "disponivel": true
+  },
+  {
+    "marca": "Nissan",
+    "modelo": "Versa",
+    "ano": 2021,
+    "preco_diario": 95.0,
+    "id_carro": 7,
+    "disponivel": false
+  },
+  {
+    "marca": "Fiat",
+    "modelo": "Argo",
+    "ano": 2020,
+    "preco_diario": 85.0,
+    "id_carro": 8,
+    "disponivel": true
+  },
+    {
+        "marca": "Kia",
+        "modelo": "Seltos",
+        "ano": 2022,
+        "preco_diario": 130.0,
+        "id_carro": 9,
+        "disponivel": true
+    },
+    {
+        "marca": "Peugeot",
+        "modelo": "208",
+        "ano": 2019,
+        "preco_diario": 75.0,
+        "id_carro": 10,
+        "disponivel": true
+    },
+    {
+        "marca": "Renault",
+        "modelo": "Kwid",
+        "ano": 2021,
+        "preco_diario": 65.0,
+        "id_carro": 11,
+        "disponivel": true
+    },
+    {
+        "marca": "Citroën",
+        "modelo": "C3",
+        "ano": 2020,
+        "preco_diario": 80.0,
+        "id_carro": 12,
+        "disponivel": true
+    }, 
+    {
+        "marca": "Ferrari",
+        "modelo": "Enzo",
+        "ano": 2005,
+        "preco_diario": 1500.0,
+        "id_carro": 13,
+        "disponivel": true
+    }
+
+]

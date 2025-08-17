@@ -1,0 +1,26 @@
+[
+  {
+    "id_carro": 1,
+    "marca": "Ford",
+    "modelo": "Ka",
+    "ano": 2019,
+    "preco_diario": 85.0,
+    "disponivel": true
+  },
+  {
+    "id_carro": 7,
+    "marca": "Volkswagen",
+    "modelo": "Gol",
+    "ano": 2020,
+    "preco_diario": 90.0,
+    "disponivel": false
+  },
+  {
+    "marca": "Fiat",
+    "modelo": "Argo",
+    "ano": 2020,
+    "preco_diario": 85.0,
+    "id_carro": 8,
+    "disponivel": true
+  }
+]

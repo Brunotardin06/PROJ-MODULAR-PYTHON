@@ -1,0 +1,29 @@
+[
+    {
+        "cpf": "12345678901",
+        "nome": "João da Silva",
+        "telefone": "21999998888",
+        "email": "joao@gmail.com",
+        "endereco": "Avenida Brasil, 1000",
+        "cnh": "987654",
+        "data_nascimento": "15/05/1990"
+    },
+    {
+        "cpf": "07963001783",
+        "nome": "p",
+        "telefone": "21",
+        "email": "p@p.com",
+        "endereco": "rua p",
+        "cnh": "",
+        "data_nascimento": ""
+    },
+    {
+        "cpf": "12201581789",
+        "nome": "polono",
+        "telefone": "21980312002",
+        "email": "p@pepe.com",
+        "endereco": "rua podre",
+        "cnh": "123456",
+        "data_nascimento": "24/10/2001"
+    }
+]

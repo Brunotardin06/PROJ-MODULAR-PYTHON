@@ -1,0 +1,47 @@
+Modulo Carro: 
+
+    - Criar função CalculaValorAluguel -> Recebe um numero de dias (int) e um id_carro (int) e retorna um float  
+    #TODO lembrar de não levar em conta a disponibilidade em verificaCarroDisponivel
+
+Módulo Aluguel:
+
+    - Adicionar um item à estrutura Aluguel: "valor"
+
+Modulo Clientes:
+
+    - ValidaCPF
+    - Listar todos os Clientes
+    - Mudar cadastra_cliente (e portanto o Joao adapta)
+
+
+MODULO PRINCIPAL:
+
+    - Cadastrar Novo Cliente (x)
+    - Listar Todos os clientes (x)
+    - Exibir de um cliente (x)
+    - Atualizar Cliente (x)
+    - Excluir Cliente (x)
+    
+    - Simula_Aluguel(x)
+
+
+    def verificaExistenciaVeiculo(id_carro: int) -> bool:
+    """Verifica se o veículo está disponível para aluguel."""
+    print(carros)
+    
+    for carro in carros:
+        print(f"id carro: {carro["id_carro"]}")
+
+        
+        if carro["id_carro"] == id_carro:
+             print("Carro encontrado:", carro)
+             return True
+    return False
+
+
+    - 
+    IMPORTANTE: Justificar checagem de intervalo!
+
+
+
+    
